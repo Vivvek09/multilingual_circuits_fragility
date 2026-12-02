@@ -280,6 +280,8 @@ def keep_band_table(df, beh, q="int4"):
             ii = g.index.values
             num = dv.dlp.values[ii] - dq.dlp.values[ii]          # how much of the INT4 loss is recovered
             den = -dq.dlp.values[ii]
+            if den.mean() < 0.02:   # INT4 barely hurts this cell (e.g. the copy task): a recovery share is undefined
+                continue
             r, lo, hi = S.ratio_of_means_ci(num, den, g.concept.values, n_boot=500)
             rows.append(dict(variant=v, task=task, lang=lang, recovered=r, lo=lo, hi=hi, n=len(ii),
                              int4_dlp=float(dq.dlp.values[ii].mean())))

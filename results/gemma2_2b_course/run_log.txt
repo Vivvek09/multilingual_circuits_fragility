@@ -1,0 +1,183 @@
+[09:07:53] model google/gemma-2-2b  layers=26  dtype=torch.float32  device=cuda
+[09:07:57] items: 5024 (dropped 0 with no answer token)
+[09:08:06] variant base (BF16 (reference)) applied in 2s
+[09:08:08]   16/5024 items  2s
+[09:09:38]   816/5024 items  92s
+[09:11:17]   1616/5024 items  191s
+[09:12:40]   2416/5024 items  274s
+[09:14:06]   3216/5024 items  361s
+[09:15:42]   4016/5024 items  456s
+[09:17:10]   4816/5024 items  544s
+[09:17:28] variant base: final top-1 acc 0.913, mean KL 0.0000, 563s
+[09:17:30] variant int8 (INT8-RTN per-channel) applied in 2s
+[09:17:32]   16/5024 items  2s
+[09:19:02]   816/5024 items  91s
+[09:20:40]   1616/5024 items  190s
+[09:22:03]   2416/5024 items  272s
+[09:23:29]   3216/5024 items  359s
+[09:25:04]   4016/5024 items  454s
+[09:26:33]   4816/5024 items  542s
+[09:26:49] variant int8: final top-1 acc 0.912, mean KL 0.0005, 559s
+[09:26:51] variant int6 (INT6-RTN g128) applied in 2s
+[09:26:53]   16/5024 items  2s
+[09:28:22]   816/5024 items  91s
+[09:30:00]   1616/5024 items  189s
+[09:31:23]   2416/5024 items  272s
+[09:32:49]   3216/5024 items  358s
+[09:34:25]   4016/5024 items  453s
+[09:35:53]   4816/5024 items  542s
+[09:36:10] variant int6: final top-1 acc 0.912, mean KL 0.0032, 558s
+[09:36:12] variant int4 (INT4-RTN g128) applied in 2s
+[09:36:13]   16/5024 items  2s
+[09:37:42]   816/5024 items  91s
+[09:39:20]   1616/5024 items  189s
+[09:40:43]   2416/5024 items  271s
+[09:42:09]   3216/5024 items  357s
+[09:43:44]   4016/5024 items  452s
+[09:45:12]   4816/5024 items  540s
+[09:45:28] variant int4: final top-1 acc 0.894, mean KL 0.0679, 557s
+[09:45:30] variant int4_pc (INT4-RTN per-channel) applied in 2s
+[09:45:32]   16/5024 items  2s
+[09:47:01]   816/5024 items  90s
+[09:48:38]   1616/5024 items  188s
+[09:50:01]   2416/5024 items  270s
+[09:51:26]   3216/5024 items  356s
+[09:53:01]   4016/5024 items  450s
+[09:54:29]   4816/5024 items  538s
+[09:54:45] variant int4_pc: final top-1 acc 0.828, mean KL 0.3030, 555s
+[09:54:47] variant int3 (INT3-RTN g128) applied in 2s
+[09:54:49]   16/5024 items  2s
+[09:56:17]   816/5024 items  90s
+[09:57:54]   1616/5024 items  187s
+[09:59:16]   2416/5024 items  269s
+[10:00:41]   3216/5024 items  354s
+[10:02:15]   4016/5024 items  448s
+[10:03:42]   4816/5024 items  535s
+[10:03:58] variant int3: final top-1 acc 0.713, mean KL 1.1132, 551s
+[10:04:01] variant nf4 (NF4 b64 (simulated)) applied in 2s
+[10:04:02]   16/5024 items  1s
+[10:05:32]   816/5024 items  91s
+[10:07:10]   1616/5024 items  189s
+[10:08:32]   2416/5024 items  272s
+[10:09:59]   3216/5024 items  358s
+[10:11:34]   4016/5024 items  453s
+[10:13:02]   4816/5024 items  541s
+[10:13:19] variant nf4: final top-1 acc 0.895, mean KL 0.0343, 558s
+[10:13:37] variant gauss4_s0 (Gauss, INT4 norm, s0) applied in 19s
+[10:13:39]   16/5024 items  1s
+[10:15:09]   816/5024 items  92s
+[10:16:47]   1616/5024 items  190s
+[10:18:10]   2416/5024 items  273s
+[10:19:37]   3216/5024 items  359s
+[10:21:12]   4016/5024 items  455s
+[10:22:40]   4816/5024 items  543s
+[10:22:57] variant gauss4_s0: final top-1 acc 0.891, mean KL 0.0745, 560s
+[10:23:15] variant gauss4_s1 (Gauss, INT4 norm, s1) applied in 19s
+[10:23:17]   16/5024 items  1s
+[10:24:47]   816/5024 items  92s
+[10:26:26]   1616/5024 items  190s
+[10:27:48]   2416/5024 items  273s
+[10:29:15]   3216/5024 items  359s
+[10:30:50]   4016/5024 items  454s
+[10:32:18]   4816/5024 items  543s
+[10:32:35] variant gauss4_s1: final top-1 acc 0.876, mean KL 0.0889, 559s
+[10:32:53] variant gauss4_s2 (Gauss, INT4 norm, s2) applied in 18s
+[10:32:55]   16/5024 items  1s
+[10:34:25]   816/5024 items  92s
+[10:36:03]   1616/5024 items  190s
+[10:37:26]   2416/5024 items  273s
+[10:38:53]   3216/5024 items  359s
+[10:40:28]   4016/5024 items  455s
+[10:41:56]   4816/5024 items  543s
+[10:42:13] variant gauss4_s2: final top-1 acc 0.895, mean KL 0.0696, 560s
+[10:42:15] variant int4_attn (INT4 attention only) applied in 2s
+[10:42:16]   16/5024 items  2s
+[10:43:45]   816/5024 items  91s
+[10:45:23]   1616/5024 items  189s
+[10:46:46]   2416/5024 items  272s
+[10:48:12]   3216/5024 items  358s
+[10:49:48]   4016/5024 items  453s
+[10:51:16]   4816/5024 items  541s
+[10:51:32] variant int4_attn: final top-1 acc 0.905, mean KL 0.0194, 558s
+[10:51:34] variant int4_mlp (INT4 MLP only) applied in 2s
+[10:51:36]   16/5024 items  2s
+[10:53:05]   816/5024 items  91s
+[10:54:43]   1616/5024 items  188s
+[10:56:05]   2416/5024 items  271s
+[10:57:31]   3216/5024 items  357s
+[10:59:06]   4016/5024 items  452s
+[11:00:34]   4816/5024 items  540s
+[11:00:50] variant int4_mlp: final top-1 acc 0.902, mean KL 0.0449, 556s
+[11:00:52] variant int4_keep0-5 (INT4, layers 0-5 kept BF16) applied in 2s
+[11:00:54]   16/5024 items  2s
+[11:02:23]   816/5024 items  91s
+[11:04:01]   1616/5024 items  189s
+[11:05:23]   2416/5024 items  271s
+[11:06:49]   3216/5024 items  357s
+[11:08:24]   4016/5024 items  452s
+[11:09:52]   4816/5024 items  540s
+[11:10:09] variant int4_keep0-5: final top-1 acc 0.896, mean KL 0.0482, 556s
+[11:10:11] variant int4_keep6-11 (INT4, layers 6-11 kept BF16) applied in 2s
+[11:10:12]   16/5024 items  2s
+[11:11:41]   816/5024 items  91s
+[11:13:19]   1616/5024 items  189s
+[11:14:42]   2416/5024 items  271s
+[11:16:08]   3216/5024 items  357s
+[11:17:43]   4016/5024 items  452s
+[11:19:11]   4816/5024 items  540s
+[11:19:27] variant int4_keep6-11: final top-1 acc 0.892, mean KL 0.0617, 557s
+[11:19:29] variant int4_keep12-17 (INT4, layers 12-17 kept BF16) applied in 2s
+[11:19:31]   16/5024 items  2s
+[11:21:00]   816/5024 items  91s
+[11:22:38]   1616/5024 items  189s
+[11:24:01]   2416/5024 items  271s
+[11:25:27]   3216/5024 items  357s
+[11:27:01]   4016/5024 items  452s
+[11:28:30]   4816/5024 items  540s
+[11:28:46] variant int4_keep12-17: final top-1 acc 0.895, mean KL 0.0572, 557s
+[11:28:48] variant int4_keep18-25 (INT4, layers 18-25 kept BF16) applied in 2s
+[11:28:50]   16/5024 items  2s
+[11:30:19]   816/5024 items  91s
+[11:31:57]   1616/5024 items  189s
+[11:33:19]   2416/5024 items  271s
+[11:34:45]   3216/5024 items  357s
+[11:36:20]   4016/5024 items  452s
+[11:37:49]   4816/5024 items  541s
+[11:38:05] variant int4_keep18-25: final top-1 acc 0.909, mean KL 0.0332, 557s
+[11:38:51] [gptq:gptq4_en] layer 5/26 done
+[11:39:51] [gptq:gptq4_en] layer 10/26 done
+[11:41:08] [gptq:gptq4_en] layer 15/26 done
+[11:42:44] [gptq:gptq4_en] layer 20/26 done
+[11:44:37] [gptq:gptq4_en] layer 25/26 done
+[11:45:02] [gptq:gptq4_en] layer 26/26 done
+[11:45:02] variant gptq4_en (GPTQ-4 g128, English calib.) applied in 417s
+[11:45:03]   16/5024 items  1s
+[11:46:32]   816/5024 items  90s
+[11:48:09]   1616/5024 items  188s
+[11:49:32]   2416/5024 items  270s
+[11:50:58]   3216/5024 items  356s
+[11:52:33]   4016/5024 items  451s
+[11:54:01]   4816/5024 items  539s
+[11:54:17] variant gptq4_en: final top-1 acc 0.903, mean KL 0.0701, 555s
+[11:55:19] [gptq:gptq4_ml] layer 5/26 done
+[11:56:19] [gptq:gptq4_ml] layer 10/26 done
+[11:57:37] [gptq:gptq4_ml] layer 15/26 done
+[11:59:12] [gptq:gptq4_ml] layer 20/26 done
+[12:01:06] [gptq:gptq4_ml] layer 25/26 done
+[12:01:31] [gptq:gptq4_ml] layer 26/26 done
+[12:01:31] variant gptq4_ml (GPTQ-4 g128, multilingual calib.) applied in 434s
+[12:01:32]   16/5024 items  1s
+[12:03:01]   816/5024 items  90s
+[12:04:38]   1616/5024 items  188s
+[12:06:01]   2416/5024 items  270s
+[12:07:27]   3216/5024 items  356s
+[12:09:02]   4016/5024 items  451s
+[12:10:30]   4816/5024 items  539s
+[12:10:46] variant gptq4_ml: final top-1 acc 0.896, mean KL 0.0466, 556s
+[12:10:48] patching: 240 items
+[12:18:58]   patch[int4] 64/240 items  489s
+[12:27:18]   patch[int4] 128/240 items  989s
+[12:31:40]   patch[int4] 192/240 items  1252s
+[12:34:46]   patch[int4] 240/240 items  1438s
+[12:34:59] analysis written to /kaggle/working/mlf_out/results (9 figures)
+[12:34:59] done in 207.3 min

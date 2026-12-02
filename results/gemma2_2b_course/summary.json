@@ -1,0 +1,112 @@
+{
+ "n_items": 5024,
+ "n_concepts": 217,
+ "langs": [
+  "en",
+  "fr",
+  "hi",
+  "zh"
+ ],
+ "variants": [
+  "base",
+  "gauss4_s0",
+  "gauss4_s1",
+  "gauss4_s2",
+  "gptq4_en",
+  "gptq4_ml",
+  "int3",
+  "int4",
+  "int4_attn",
+  "int4_keep0-5",
+  "int4_keep12-17",
+  "int4_keep18-25",
+  "int4_keep6-11",
+  "int4_mlp",
+  "int4_pc",
+  "int6",
+  "int8",
+  "nf4"
+ ],
+ "model": "google/gemma-2-2b",
+ "compute_dtype": "torch.float32",
+ "gpu": "Tesla T4",
+ "H1_int4": [
+  {
+   "task": "translate",
+   "lang": "fr",
+   "diff": -0.06044752890899502,
+   "lo": -0.09283662626227179,
+   "hi": -0.03023414205795982,
+   "p_holm": 0.0005998800239952009,
+   "verdict": "more damage than en"
+  },
+  {
+   "task": "translate",
+   "lang": "hi",
+   "diff": -0.16165583747919768,
+   "lo": -0.23356117585639502,
+   "hi": -0.10348529039084116,
+   "p_holm": 0.0005998800239952009,
+   "verdict": "more damage than en"
+  },
+  {
+   "task": "translate",
+   "lang": "zh",
+   "diff": -0.07609659334998366,
+   "lo": -0.11085902436687488,
+   "hi": -0.04708344063460928,
+   "p_holm": 0.0005998800239952009,
+   "verdict": "more damage than en"
+  },
+  {
+   "task": "antonym",
+   "lang": "fr",
+   "diff": -0.24763794156587532,
+   "lo": -0.5185108536652537,
+   "hi": -0.061837296980534584,
+   "p_holm": 0.0005998800239952009,
+   "verdict": "more damage than en"
+  },
+  {
+   "task": "antonym",
+   "lang": "hi",
+   "diff": -0.3631690638810712,
+   "lo": -0.47694697353606097,
+   "hi": -0.2609433788382962,
+   "p_holm": 0.0005998800239952009,
+   "verdict": "more damage than en"
+  },
+  {
+   "task": "antonym",
+   "lang": "zh",
+   "diff": -0.12584064146567595,
+   "lo": -0.18636512887912918,
+   "hi": -0.0715868063607534,
+   "p_holm": 0.0005998800239952009,
+   "verdict": "more damage than en"
+  }
+ ],
+ "H2a_output_language_after_tokenization_controls": [
+  {
+   "lang": "fr",
+   "coef_raw": -0.07750986490061254,
+   "coef_ctrl": -0.05492028030038414,
+   "p_ctrl": 3.505315388082294e-05,
+   "survives": true
+  },
+  {
+   "lang": "hi",
+   "coef_raw": -0.15721323447669616,
+   "coef_ctrl": -0.038055435773949896,
+   "p_ctrl": 0.6075763868020128,
+   "survives": false
+  },
+  {
+   "lang": "zh",
+   "coef_raw": -0.08613885698850876,
+   "coef_ctrl": -0.06539954025055635,
+   "p_ctrl": 0.02526279688951152,
+   "survives": true
+  }
+ ]
+}

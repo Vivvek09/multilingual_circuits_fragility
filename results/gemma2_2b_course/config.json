@@ -1,0 +1,65 @@
+{
+  "model": "google/gemma-2-2b",
+  "dtype": "auto",
+  "device": "auto",
+  "langs": [
+    "en",
+    "fr",
+    "hi",
+    "zh"
+  ],
+  "tasks": [
+    "translate",
+    "antonym",
+    "repeat"
+  ],
+  "templates": [
+    0,
+    1
+  ],
+  "n_per_pair": null,
+  "n_shots": 4,
+  "drop_flagged": false,
+  "seed": 0,
+  "batch_size": 16,
+  "variants": [
+    "base",
+    "int8",
+    "int6",
+    "int4",
+    "int4_pc",
+    "int3",
+    "nf4",
+    "gauss4_s0",
+    "gauss4_s1",
+    "gauss4_s2",
+    "int4_attn",
+    "int4_mlp",
+    "int4_keep*",
+    "gptq4_en",
+    "gptq4_ml"
+  ],
+  "kl_topk": 512,
+  "patch_variants": [
+    "int4"
+  ],
+  "patch_tasks": [
+    "translate",
+    "antonym"
+  ],
+  "patch_n_per_cell": 40,
+  "patch_kinds": [
+    "resid",
+    "attn",
+    "mlp"
+  ],
+  "patch_require_correct": true,
+  "gptq_nsamples": 64,
+  "gptq_seqlen": 256,
+  "gptq_damp": 0.01,
+  "preset": "course",
+  "n_layers": 26,
+  "compute_dtype": "torch.float32",
+  "device_used": "cuda",
+  "gpu": "Tesla T4"
+}
