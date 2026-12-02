@@ -303,11 +303,12 @@ def _build(langs, tasks, n_per_pair, n_shots, seed, drop_flagged, template):
         nouns = NOUNS
         for task in [t for t in ("translate", "repeat") if t in tasks]:
             pairs = [(s, t) for s in langs for t in langs if (s != t) == (task == "translate")]
+            # one concept sample shared by every pair, so language comparisons stay paired by concept
+            idx = list(range(len(nouns)))
+            rng.shuffle(idx)
+            if n_per_pair:
+                idx = idx[: n_per_pair]
             for s, t in pairs:
-                idx = list(range(len(nouns)))
-                rng.shuffle(idx)
-                if n_per_pair:
-                    idx = idx[: n_per_pair]
                 for ci in idx:
                     row = nouns[ci]
                     concept = row["en"][0]
